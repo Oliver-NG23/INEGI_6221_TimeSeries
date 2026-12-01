@@ -45,8 +45,8 @@ Economically, this high accuracy reflects the stability of the healthcare sector
 We can see the high accuracy of both models with the real data. To convert the index back into real values, we simply divide the monthly index (base 2018 = 100) by 100 and multiply it by the actual value recorded in the base period.
 * Having a **99.5% baseline accuracy** into real values, if a healthcare sector 6221 had **1,000 direct employees in 2018**, and have a growth rate in **2024(Real data) of 114.9558** the staff **increases only 150** in six years.
 
-## Tecnologías usadas
-* Python 3 (Pandas, NumPy, Matplotlib, Seaborn)
+## Technologies
+* Python 3 (Pandas, NumPy, Matplotlib, Seaborn,)
 * Jupyter Notebook
 
 ## Data set
