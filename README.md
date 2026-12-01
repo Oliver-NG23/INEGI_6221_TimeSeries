@@ -31,7 +31,7 @@ Evaluating Sector 6221 shows that both the **SARIMA** (MAE: 0.4959 | RMSE: 0.816
 
 Economically, this high accuracy reflects the stability of the healthcare sector, which is anchored by committed budgets, fixed staffing, and recurring demand. Over the medium term, however, the widening confidence intervals properly capture the compounding uncertainty of an integrated series (𝑑=1), accounting for future risks like public spending shifts, medical inflation, and seasonal outbreaks to support prudent financial planning.
 
-## 4. Conclusion
+## 4. Overall
 
 | Fecha      | REAL DATA | SARIMA  | SARIMAX |
 |------------|----------:|--------:|--------:|
@@ -42,11 +42,11 @@ Economically, this high accuracy reflects the stability of the healthcare sector
 | 2024-11-01 | 114.9979  | 114.6042 | 114.6047 |
 | 2024-12-01 | 114.9558  | 114.8244 | 114.8249 |
 
-We can see the high accuracy of both models with the real data. To convert the index back into real values, we simply divide the monthly index (base 2018 = 100) by 100 and multiply it by the actual value recorded in the base period.
+We can see the high accuracy of both models with the real data; To convert the index back into real values, we simply divide the monthly index (base 2018 = 100) by 100 and multiply it by the actual value recorded in the base period.
 * Having a **99.5% baseline accuracy** into real values, if a healthcare sector 6221 had **1,000 direct employees in 2018**, and have a growth rate in **2024(Real data) of 114.9558** the staff **increases only 150** in six years.
 
 ## Technologies
-* Python 3 (Pandas, NumPy, Matplotlib, Seaborn,)
+* Python 3 (Pandas, NumPy, Matplotlib, Seaborn, statsmodels)
 * Jupyter Notebook
 
 ## Data set
