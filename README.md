@@ -1,6 +1,6 @@
 # Time Series of Healthcare System 6221 INEGI 
 <p align="center">
-  <img src="p1.png" alt="p1" width="400" />
+  <img src="p1.jpg" alt="p1" width="400" />
 </p>
 
 The healthcare system in Mexico faces a critical low hostpital staffing, accorging to news reports and constant strikes, operating below the international standards. This issue is exacerbated by a unequal distribution of the hospital staff, leading to hospital overcrowding, delays on the service,shortage of medical supplies ,and a long working hours that compromises both, quality of care attention and the well-being of heathcare workers.
