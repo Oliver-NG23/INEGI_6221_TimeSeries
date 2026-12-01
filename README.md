@@ -1,4 +1,5 @@
 # Time Series of Healthcare System 6221 INEGI 
+![P1](P1.png)
 
 The healthcare system in Mexico faces a critical low hostpital staffing, accorging to news reports and constant strikes, operating below the international standards. This issue is exacerbated by a unequal distribution of the hospital staff, leading to hospital overcrowding, delays on the service,shortage of medical supplies ,and a long working hours that compromises both, quality of care attention and the well-being of heathcare workers.
 
@@ -8,7 +9,7 @@ The healthcare system in Mexico faces a critical low hostpital staffing, accorgi
 
 ## Findings
 
-### 1. Trends
+### 1. Trends  Gráfico positivo
 The graph shows the evolution of financial indicator in Mexico´s hostpital sector from 2013 to 2025 from definitive data.It highlights a consistent increase in personal expenses and total remuneration, while hospital income also grows but with some fluctuations. Mainly after 2020, rising labor costs and expenses may reflect increasing pressure on hospital supplies, these trends are relevants to focus on the issue of low hospital staff.
 
 ![Hospital Trends](Hospital%20Trends.png)
