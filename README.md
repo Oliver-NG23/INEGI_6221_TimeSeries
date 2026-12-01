@@ -4,7 +4,7 @@ The healthcare system in Mexico faces a critical low hostpital staffing, accorgi
 
 ## Goals
 * Analyze relationships between the variables.
-* Build a model to predict hospital staff.
+* Build a model to predict hospital sector 6221.
 
 ## Findings
 
