@@ -9,7 +9,7 @@ The healthcare system in Mexico faces a critical low hostpital staffing, accorgi
 ## Findings
 
 ### 1. Trends 
-The evolution of financial indicator in Mexico´s hostpitals sector from 2013 to 2025 , as shown in the graph, there is a consistent increase in personal expenses and total remuneration, while hospital income also grows, albeit with some fluctuations.
+The evolution of financial indicator in Mexico´s hostpitals sector from 2013 to 2025 , as shown in the graph, there is a consistent increase in personal expenses and total remuneration, while hospital income also grows, with some fluctuations.
 Primarily after 2020, rising labor costs and expenses may reflect increasing pressure on hospital supplies; these trends are relevant for addressing the issue of hospital understaffing
 
 ![Hospital Trends](Hospital%20Trends.png)
