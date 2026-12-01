@@ -20,7 +20,8 @@ The graph shows the evolution of financial indicator in Mexico´s hostpital sect
 | SARIMA | 0.49587 | 0.66738 | 0.81693 |
 | SARIMAX | 0.48743 | 0.64380 | 0.80237 |
 
-The model SARIMA and SARIMAX have almost the same accurancy, that shows that the model SARIMA(Less complex model), can capture successfully trends, 
+We found in the data set, that the model have the gratest variation in Perios of COVID, therefore we add a exogenous variable.
+In conlcusion the model SARIMA and SARIMAX have almost the same accurancy, that shows that the model SARIMA(Less complex model), can capture successfully trends, 
 specially considering that the series contains a limited data set.
 
 ### 3. Predictions
